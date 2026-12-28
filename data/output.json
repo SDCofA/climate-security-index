@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "climate-security-index",
-    "generated": "2026-12-28T06:58:52.002168+00:00",
+    "generated": "2026-12-28T22:44:37.500207+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,11 +23,21 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "42"
+      "value": "45"
     }
   ],
   "live_data": {
     "news_articles": [
+      {
+        "title": "Climate change has reshaped Alaska : Here & Now Anytime",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORHR3RGswLU9GYUlXc2oyOGN2V2tBU3k5UmdVWUNuclBfb21WSjlMcGIxRW5lN0E4S3hPVVJNMEVzaFp0SjBxbXRlYWJFQ0l6cmh0dE9kMmRjY0ZvQU1IZTBkZHZTYVBTZ1BNd2hGVkF4VVlyNzhieGZsSEYtTER6TkxNNXRuQQ?oc=5",
+        "domain": "www.npr.org",
+        "publisher": "NPR",
+        "publisher_url": "https://www.npr.org",
+        "language": "",
+        "seendate": "20261228T200001Z",
+        "source": "GoogleNews"
+      },
       {
         "title": "2026 in environment and climate",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5",
@@ -39,23 +49,113 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Prescribed burns resume in Maryland amid respite from drought",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzNRd1NpZFc3eTNJOHNUWUZOeWFhenBIcVVsZ290UmZsQjhPNXVrc01lRFF3RG40VjA1TFhRQnhScVNVM3ZUNDR2QVUxVGYwT0s0cHQtUUhrcXAtMTQ5a3ZVRm15aDYxbGx2dW1FWF80RHVCX2FWQW9YTVYwdU83aEFPbTJmMUNmRmdJX3FqV1lrQ0tVWnBiUjdmUG9iQVhfTlNz?oc=5",
-        "domain": "marylandmatters.org",
-        "publisher": "Maryland Matters",
-        "publisher_url": "https://marylandmatters.org",
+        "title": "A bright red flower shows signs of adaptation to climate change",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2FjMzJjRTBSQkN5OHhjMUhmNmdpb1E1RF9zSmhSdkJqdFdnMTdxM1lpWjBpMHViazJaV3NGcTRSbWhuODdvWm1HVDF5cUt4Nlg5QkpKb0RqUnBuNWdaaWFjZmZxYVV1dmRDdkxvaHBrV1VUYmdBandvWDBSWFQtdFNTblJnNmhZTGJscEtwMGlncDhaa0o3OUNMZVE5TG5maHFHbWxkdnE3dk0?oc=5",
+        "domain": "yaleclimateconnections.org",
+        "publisher": "Yale Climate Connections",
+        "publisher_url": "https://yaleclimateconnections.org",
         "language": "",
-        "seendate": "20261228T013723Z",
+        "seendate": "20261228T115900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UH secures $6.48M in federal grants to strengthen agriculture workforce",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FeVppYTlaZXpRUFB6NHhtUHVDRUpqX0tMX2pSLV9yQlF2VlMtUGpRRnJ4MWxLdklleThwWFphOHV1MVhURnVpWnBxR2tLUVJqY0d5RGZ3YXZLSGpxZDVCcUVRVEQ5RXBsZ2FPeEVyTUVVbmFfdXFqSnhJQQ?oc=5",
-        "domain": "www.hawaii.edu",
-        "publisher": "University of Hawaii System",
-        "publisher_url": "https://www.hawaii.edu",
+        "title": "‘It’s hard to ignore’: State’s top agriculture official reflects on challenges of 2026",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHdrWDBRbUJMbGtEWmFHU01SS3NMZ0M2dnNIbm1EclRXUTlWMHFnOEpNSzJISkc2REhSVGt1Y0ZEYkRsVGp5TnJQRksxbXRRUktIRW42UDF3UG9RRVF1QmpZQndHVk5kaHF1ZzVIdTltYzlJOTFvTldRbU92Smx2bFlOd1h0d1gt?oc=5",
+        "domain": "www.wpr.org",
+        "publisher": "WPR",
+        "publisher_url": "https://www.wpr.org",
         "language": "",
-        "seendate": "20261227T180009Z",
+        "seendate": "20261228T110000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Migration, Displacement and Planned Relocation Related to Climate Change in Brazil [EN/PT]",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUJRYUNuQkk5ajFyWkdtSmxxMERIdEVLQzVVNy1RRnBldkhKeUx3cEJrVl9pZ3hZcUw4YV9QZlkxRFZKMTRmN2dfd0dKUVNpSTRRU3kzY3ZpdmZjR0hxb2d6T0hYT3dROVJxMzl0c3V1dWdKVmNLZ09zRHhJUnhXNVZzX0NBcFc4RUtPYlMyZTk4NmNSX3RzRm5WTWM5QnFCTDRTcUdhb3E1by1NLXpqbnVnUGYxVnM?oc=5",
+        "domain": "reliefweb.int",
+        "publisher": "ReliefWeb",
+        "publisher_url": "https://reliefweb.int",
+        "language": "",
+        "seendate": "20261228T112353Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Inside the classroom and out: AI, climate change and money shaped education news in 2026 | WUWM 89.7 FM",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXZ0YjVXV0tGTGFrYlJmcTQyNENoSE94X0tCbzFYNFJfLUZSRklFUXQwa01fclhQcnR4djF4SFJpYVpFbzdEbGIxT2gxN1FmYjVjMGp0UGJqMWtqeXExQTIyR2MzVGEzR2RvczhBVVpoNEViSnpKTktVXzdOcXVzRQ?oc=5",
+        "domain": "www.wuwm.com",
+        "publisher": "WUWM",
+        "publisher_url": "https://www.wuwm.com",
+        "language": "",
+        "seendate": "20261228T170913Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Central Valley agriculture in 2026: A year in review",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU1lcXlCTE9ob3Q2TVA0bHpGd2c5dnB1ZUs3NGVTaWk5QjBYMlhyb01WMnZiSldXS0xXNnFUTXRQSFVhRlhnME9SMmhUVmJrZC1JazVFekxNUHZMQnVobHZLcWRfR2FyR1VuS3dpbGZSa1NGX0szbUY5OE5pU1BUOU5aRVA?oc=5",
+        "domain": "thebusinessjournal.com",
+        "publisher": "The Business Journal",
+        "publisher_url": "https://thebusinessjournal.com",
+        "language": "",
+        "seendate": "20261228T221457Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Board of Education Listens To School Climate Presentations",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZlQnotNEM1c1dNNjhuWXF3QUl0ZHVhOWlmU085VTFNdElMZ2JodWhiVGQ0T01PaGVaUWRlWHVCMnZOU1RGRkVGWHdHNTh6bVVQWHFsRVdEYTN3Q0MyVzJ2OGlHcjFqcmdxRDJGTC1KT3lDSlktZDJLSTMwSU9mb0lWd2JCTGlyclNTc0pWWWpmdlZrU004LVBTTQ?oc=5",
+        "domain": "www.newtownbee.com",
+        "publisher": "The Newtown Bee",
+        "publisher_url": "https://www.newtownbee.com",
+        "language": "",
+        "seendate": "20261228T180540Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Oceanographer says climate change means stronger El Niños and 'intolerable' conditions after 2050",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1J1UEMyNnBwUW1VQXp5eXluRFlNcnZBTzdIdGhkU25FMWpfWURLb3d5c2QxQldjSjloNF9TUVdnUWNYeFc4MGVGYkJVYUc4azR3dHlRMGN5RjVuZUxfSVduYXZXcnJhdVVUMlMxVGl1a09mTmdVSnpRd0xUT1Y5U3NMRGQ0Mm0tMEFTVFdlaFZsYU1FMFFCMmllTDdoanA3SUxMRHh6X3VZUldJc3dNU1BKT3dUdWxBQ2k4NWJmLUF3NDZkemQ2VEF3dmtJX1h4RWc?oc=5",
+        "domain": "www.kjzz.org",
+        "publisher": "KJZZ",
+        "publisher_url": "https://www.kjzz.org",
+        "language": "",
+        "seendate": "20261228T202100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "It was carnage: Climate extremes wreaked havoc on Wyoming in 2026",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVZ4VkJTM3ZVNkNvTHhITFlHLUJ4V0ZJTl9WbzJKVWszX0lOemRLT3hCcHNZSG9pZ1F6ZWFvdWQ0cEpxU05ZRmc3TkwxLS1ZazJqMlI5a2J4ZWYtRU1lWGh6cWFGVVFxNndERGFPSGhRcXlDUE1zbjZ0VVM1TTNSNEI0RDBhQjVQN3hHZ0ppaEFWbklPSFNRM2YtQzFVVS03bk1TMDlMWVlKUElSa3JsbFJEUUtBY0huRXlkRF80WWFWWGVy?oc=5",
+        "domain": "oilcity.news",
+        "publisher": "Oil City News",
+        "publisher_url": "https://oilcity.news",
+        "language": "",
+        "seendate": "20261228T142638Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The Climate News That Made a Bad Year Worse",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmNmVXo1QzI5Mk5aU2tUSmUzS1g3bm0xdEZLaUprRE5YUU1FZ0dvYkFLTHRUbml2bmhGd2JyajJ5bGptSDRfb0l4cnE3Vk11WTZ6c0JfN2xQYkxWVko1TDNUUEhRaWZzNV82cHJId19rVEVubml0OWZqdllYVmdVclBmS1VtZ3R4QmVBdVJ4T1hORDR1YzNwRDdSUE9uUQ?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
+        "language": "",
+        "seendate": "20261228T190108Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Mass. lawmakers reach deal on historic $4.17b climate bond bill",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTlFYWNJZjNGYVJ0cW1XTUtFeFZXS2p0TDFtcTYwZGxjWGhIQ09HeXpkNHE5emJON09hc0djRGQxSEdyMVhyV3VPSndnQnZYOXg1ekVqcTRVeDFSRGpYVU4xZ3ZiaWNick9zSl9pbzNTWVZSdVhpLVU1dEJQV0RfZHFyZ1FuOGxS?oc=5",
+        "domain": "www.bostonglobe.com",
+        "publisher": "The Boston Globe",
+        "publisher_url": "https://www.bostonglobe.com",
+        "language": "",
+        "seendate": "20261228T181045Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Philanthropic donations help fuel agriculture research advancements",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVplX2N4bXRjLUtUVVVpemIzRDBLd1IzTmRrclRyUDgtLWpfTno5QnVDMTVST3llOHJEc01tR0l6RU92a1JjY1A5bnUxN0ZFbkVXeW1ralppaXM2OTBtdVlxSWQ5VEd0al8tSXl3WXJZUGRhcTVMVTNoWFZqaTVySkdHRm5OMjd5dUloQUpFQThHVTNQb2NZRTFyS2lOd3dZTFdJdg?oc=5",
+        "domain": "www.agweek.com",
+        "publisher": "Agweek",
+        "publisher_url": "https://www.agweek.com",
+        "language": "",
+        "seendate": "20261228T113348Z",
         "source": "GoogleNews"
       },
       {
@@ -69,63 +169,153 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Howard Lutnick mocks climate science. Scientists push back",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHUwdkpZZGlBamNNN09ORFZ2Q2lBbVBDU2JtSG1BU0NkVzdrWW9xam4wR3BOS3BiU0doTEVHWnFUbzZCcExqT0NaZGJYQmg5VVRKY0JJRy1QLWstd3NrS3hyTzJldmlGVDU1N21JdDdKQkc5T1lXaWtEc1BQSE5EYnNYVE92MThMekRXOTlRQXZfNFBIV1lTY19jMzN6cDc0N0UxcW01ZW4?oc=5",
-        "domain": "www.usatoday.com",
-        "publisher": "USA Today",
-        "publisher_url": "https://www.usatoday.com",
+        "title": "Wisconsin partners with Tribal Nations on new climate framework",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRHpjUkJ2d2ozZktKR0pGUFRDZkNkdTQxeHZLbFhOcGt2cXZOMmNaREJiVU8xcWRaS0diSFZoMkZXVzNXLXJFcUcwYkRxdl82a3REclJpSlNHZG56WmFhaGlwY2xJVkduYV9HbnFZQy1WbEtocm1aSXFSdmdQTURzYnVTVmY5a2JyR1RXZXBaQk91Sm81cEFlZmFsUnNDTW1sMzNlWVNyVlVsaUxKMTIwUXBNV1RKdGVBXzVDZHg4YnJaUlJZelpRWTBFWlczbkVUWUc3Qkk3TmVJY0FJQnhOakU5R2NOdw?oc=5",
+        "domain": "www.wkow.com",
+        "publisher": "WKOW",
+        "publisher_url": "https://www.wkow.com",
         "language": "",
-        "seendate": "20261227T174400Z",
+        "seendate": "20261228T204522Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UH secures $6.48M in federal grants to strengthen Hawaii’s agriculture workforce",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFB6TEU4ck5mc0VnZ0x5WS1rUTU5ZkxkOE9UTThraUk5OEJ1OXV0bmZpT2VQVDJoX1hiWE56NkVyNEFpWmVHUVhHNHZPcl9pdXh2aUpqUFVCZ3gwZW10UzdCVUVBb3BCaU1hbzlXdEdER2FPX0kxcURQTHFMUThhazdCSnRDa3QyX0tkbnNvTnAzRXIwSjk2ZkhMNzlodHpzd0NEODh5UmZ5RGxDdE13Wi1uMNIBxwFBVV95cUxNYVRZX2VQRHJNWE52aGo5VUhVclpsb1JKb0tORkduVjZFOEV1OEJiUnBqZVJQZVJVMlVmbVo2ZjZPenJZQ2sxNHFVNWhrNmpuZjktelF3YU0zdGhfWDhRZ3c2TUtWYWdiY2NPWE1neERibENLcUVkRnc5T1NzazhQUmxmN0N5a3RTNmo0ZkJWX2RmeGhuei1xXzJjVENSUWhMaVpDNEE5VmNWT2RUTEdDd0hKRTFxV3hDYXFuQUlZN1RnYV82QVdN?oc=5",
-        "domain": "www.hawaiinewsnow.com",
-        "publisher": "Hawaii News Now",
-        "publisher_url": "https://www.hawaiinewsnow.com",
+        "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUlSWC1BaTdDNmVXbUhvZWZUcHk2aGI1bXFZdU9qakRPa2VTRVBSaktPWXVTaEwyYlhFSnM5a0RrVFNSbm9weENld3dDbWZnLUx6R3RiaVNJaWlXQXVOODRoZWdZVVRsOFItN3UzZUhmVUxtaVZkc0hWSUZjdmZuUnZsZFVIU1AwUExvUHgyUkpXNkJEcnpwOTNjSng4bGFoZXY0Qko4Z0ZmUG8xOXZXbkFPbzh6Y3RxelFCNA?oc=5",
+        "domain": "insideclimatenews.org",
+        "publisher": "Inside Climate News",
+        "publisher_url": "https://insideclimatenews.org",
         "language": "",
-        "seendate": "20261228T002700Z",
+        "seendate": "20261228T095500Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Three Ways Sahel Communities Are Building Peace Where Climate Stress Meets Fragility",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDN5ZXRXZnhOaWx6NUFYcVhhNVBHSVpOM0ZCdGpaSDViMzJIM0NvQy1uejN4WVN4aThSUk1LQ0tzYlNJNkhtOXE2OUNPbWZpemZyYmlDVlRLVEwwcnY4ZGdnWkNTNWVudUZ1bE01M0h4enhaUXpXUEE0OGxaWnRxYTFfc0xkVlFVdE1KMUlJZ0hNZldMMEhqVnI5TENTSFhlRTl1MFFrcUpUdnM?oc=5",
-        "domain": "peacenews.com",
-        "publisher": "Peace News Network",
-        "publisher_url": "https://peacenews.com",
+        "title": "YEAR-ENDER - Climate overshoot comes into focus as scientists warn of hotter 2027",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUNXTUNVekRnaXVRY0xhT29NOXFxTFJPS1ZPSG5LYnFHY2pvNXhOQVREcWJRNkxqLWlrR3FianQ0MjZ4QnAxWFl6cTJVYmdaSnBZbVRUd0R6TGs0YS1Tb1hhN1hDQTVxWklkNWZMNzFueTBONTlfdDdQOW9vNHpIQWRDempMbGdyT2Q1THhEQ0w2Wi1RQlpOdzIzajl0bEw3YnlWLVRhUUg0SEFMWFN0VjUzZlZpaFhjVHc?oc=5",
+        "domain": "www.aa.com.tr",
+        "publisher": "Anadolu Ajansı",
+        "publisher_url": "https://www.aa.com.tr",
         "language": "",
-        "seendate": "20261228T040225Z",
+        "seendate": "20261228T171732Z",
         "source": "GoogleNews"
       },
       {
-        "title": "The Late Don McLean On Climate Change, Touring As An Old Guy, More",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JPU2JCc29hWENNcC0wN3JKazUtZGtmWTA2MXdPeWk2dVdyai1pT1ZBdUhyQjgzb2FtSlN4eE40ZFhMMU1Obm5wdTFNeEwya0xCVWZzQVg3azZEQzdxVDBHU3lUazhhTUktZTNnNjZHUHV5TGd3cS1lRElHdjIycGxJdl9nS2lQYUJzWWd3ekRPdnROMGJaalFTdVRGMkJMZElUcDlPSXZ2cmZ6anQ1ZDYwOW4?oc=5",
-        "domain": "www.forbes.com",
-        "publisher": "Forbes",
-        "publisher_url": "https://www.forbes.com",
+        "title": "It’s likely the nation’s hottest year on record — and the ‘super’ El Niño is only partly to blame",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnp1ZWVXMG1YeV9YTy1BRjgtS2t4bkNYVTk5dlJnSWVISnFRaVQzQkNJS3lDNHdnZlVUOGtPTmlXT0F2LWlPQ1ZEQVZOdDEyZUJmT1hCcDRwRXB1UWVBbnJaR2Z0TTB6ZWMxTHZGRWlPOVJRSUZJTlYxNjl0YUQ4R3h2OGZpMGR1bVNrbVh6dzd2WjhjZ2xvUElOTXJlcnhiMENuenYtUzBVUjMtaUhicnFSbWxkbDQ?oc=5",
+        "domain": "ipmnewsroom.org",
+        "publisher": "IPM Newsroom",
+        "publisher_url": "https://ipmnewsroom.org",
         "language": "",
-        "seendate": "20261227T150055Z",
+        "seendate": "20261228T171705Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Building coastal resilience in a changing climate | Newswise",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjVfQVZCMzExY0ttM0RIZ182MFh6YWloa3dZbWhhZ2ZTaHhoa0RYNmdfcnIwMkpBTkxhWGFqc2Uxd09GTFJaVW4xdENIQnNkSG1ZYjYtN01MTHBvUXc2eW9zQU5RNzdlSjVoRVhlZXFXZk9qZWxaNmQ4dkdJTHJCX05LUlM4VHZSMmpJ0gGLAUFVX3lxTFA2NV9BVkIzMTFjS20zREhnXzYwWHphaWhrd1ltaGFnZlNoeGhrRFg2Z19ycjAySkFOTGFYYWpzZTF3T0ZMUlpVbjF0Q0hCc2RIbVliNi03TUxMcG9RdzZ5b3NBTlE3N2VKNWhFWGVlcVdmT2plbFo2ZDh2R0lMckJfTktSUzhUdlIyakk?oc=5",
-        "domain": "www.newswise.com",
-        "publisher": "Newswise",
-        "publisher_url": "https://www.newswise.com",
+        "title": "Brewster County order restricts some fireworks amid drought",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmJ2U3ZyQTJDNGtoV3N1dHhDMEpWZl94bU9yemtmbFVLZ0Q5UlZuZ1JmV2JpaDFGTWNtTDc2WHRUNmFxV010ZmlhalNJNGN4QlUwU3dob0c1Q0d2SjJHWEFseVhOcHBHM3BQQlFiTFhnXzNSU2dESWVFWS1sLXZIdXFidTZhdTBoMXA1dkVyZERTZVZLZ0EzTVF3TlBBZTh30gG0AUFVX3lxTFBJQVJQZ2l4NTIyWVRaYU5ic1Z4ZDF0UlNreTVYaGtkbC1oaVZUNmdLQi1uSkx2Y1RDNGs5em53TDBqZGtLaFBsbmM5UG85UFc4R0pKaGNSUE5sOGtfTlJRWnp5VkhLb2FjbThaN0NfZFVCeW84RFZyTGpnSW5GSlh3ckxxbXF0WjlNcUlsdk9QUFQ2LVNnbm5uZ0dNazMyZmswcG51U0o2bkhmZFNBbGVMd3F5aA?oc=5",
+        "domain": "www.firstalert7.com",
+        "publisher": "CBS7",
+        "publisher_url": "https://www.firstalert7.com",
         "language": "",
-        "seendate": "20261228T020500Z",
+        "seendate": "20261228T165700Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Six Video Games That Let You Play Through a Changing Climate",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBQU0oxbngwdjBZa00wd3Y5Q3BVQTNIdFgyRGhoS2lsVHFEb3BFMGZJSE03NHpUcTJ1RkJveTh2akNBQkZGQXZ3WTZjUDNpVURWN1N3X0dMRE1QRHNpeEY3aWNLTE9wamZjWU1KLWxvWUdHNzdXdFlhUDVFbGlTYTRWMUVtZDJuNFpxNVdldHdGQUtTQTFZYUlHQXRmbTEwZF85X05mNGQ4elFpWjdmdw?oc=5",
-        "domain": "www.bloomberg.com",
-        "publisher": "Bloomberg.com",
-        "publisher_url": "https://www.bloomberg.com",
+        "title": "Gov. Evers Announces Wisconsin’s First Climate Resilience Framework, Developed in Partnership With Local Communities and Tribal Nations Across the State",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcnlQVDJmN1JyY3RRa0ZZaFBCRk5mLWpRMFRnVmpONmszQ3Q0WmxZZnpOQUcwYnFiN3hkLXp6ODFfYTZpd2RZY0tOTUV0Y2R5WkJsbUVERm9RRDN0ak1uSVpMN0FhWWRLcjFRcEE5b18yUW9YeG9RS2YxRzI3LUEyQ0lWekZSWjhNNlkxcTZFc1BtaGtUc0FTQkVyc2c5Y3BPdkdza2RTRV9fZl9hNE9aVTVYVXlNa3BpTnBoemZxOHNXWFNMeHg4ZG9KakxuaTR4SFNGWDY0LVdoa0pWNkNlakFZenJ2RUNBZVZXMkM3RzlSc3hFTW45X0JCRnlEQWxMX21ISHY2dlZSSEotdlRzTGR6cjh4Nk50cnc?oc=5",
+        "domain": "urbanmilwaukee.com",
+        "publisher": "Urban Milwaukee",
+        "publisher_url": "https://urbanmilwaukee.com",
         "language": "",
-        "seendate": "20261228T050000Z",
+        "seendate": "20261228T162900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Life Near America’s Deadliest Coal Plant",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzJ6LXdEWDh2bDBIbkFsSVF5eTQ2M3JOdDNSYTcxd1hLZGRPSlVsWTVJQVdxTWRHZTJlbVdjcUxKa2ZsbHg0TUFnSE9NNi1qUGFHZFF4SlJWZFdYMloycjR1bnZ1TFg4QjhlZHV4MjdFZVRDNW8xQTE5SkwyVlFwVUtKZUdha3VrcVdCcg?oc=5",
+        "domain": "insideclimatenews.org",
+        "publisher": "Inside Climate News",
+        "publisher_url": "https://insideclimatenews.org",
+        "language": "",
+        "seendate": "20261228T124000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Arizona's 2026 climate and justice leaders look for hope for 2027",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUHZveEVzbXY2dUZBOGtVT2IxSWduU0N6eHpqWW1LM1plMlJ6c2xlcGFucEtWZ1pudHRhYWdyZzU3RUd1QlR2Vm05ZnNQMVNvWk9reWptaExubnZPc3NmZFc3eWJiSUlMQ2RLMkhRWkstRmk4QlZpTHNXemFFVk90cWlsTU5KY0FXR0g5NTJZeml2OXJTS3RVcmNrRk1zbmp0RTY3VjhfZW1pdERIbkR4Rk9YU2drLUlGTmc?oc=5",
+        "domain": "www.azcentral.com",
+        "publisher": "azcentral.com and The Arizona Republic",
+        "publisher_url": "https://www.azcentral.com",
+        "language": "",
+        "seendate": "20261228T183800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Climate Disasters During Pregnancy Linked To Anxious, Stressed Children",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZUMyY3VacFBUTE5mNGw4dXpKXzhCNXBVN0dOOHdOT0hYZlhfdFgtUUtSaFdhWlA1bGJLLWYtRHJ4TUFLdk5rQURoYUJWUGMzdWx2MFE3LVp4bEZfQk5Lc2hfV2ViTm80NUhsYUo2TTVJZGlENTFIN1VMTlF1YnJYc0lycjZtbHBna2pmYl9qSjQydVR2S1NnSUJrWXMtTU1Gc29jV2w4YTlZZkh3RnZObGFMMGJ5ejAwVDFyZ0NxN2s3Mzl6bmJkbDlB?oc=5",
+        "domain": "www.usnews.com",
+        "publisher": "U.S. News & World Report",
+        "publisher_url": "https://www.usnews.com",
+        "language": "",
+        "seendate": "20261228T114500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Climate Change Made Spain's Wildfires 20 times More Likely in 2026. Here Are 4 Other Disasters It Amplifies",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEhYTjNtdG1kdGJ2OHRLalRKMGg2d1c4ZUllbnB6Y25QbTRHV3A3YUtYQVktLXdZVmhFcDVGYkpram1ySnN0SVRrdE1rT3RyazZKMlRINkZfSk83cWVvcHF1TnQ5c2RHSmcxWWhONUF3MTctemVxeTVPZGlHblF6SkZLRmRQUUxGaF80UHBsNzg5OFU0?oc=5",
+        "domain": "www.zmescience.com",
+        "publisher": "ZME Science",
+        "publisher_url": "https://www.zmescience.com",
+        "language": "",
+        "seendate": "20261228T143108Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Trigg County Winter Season Agriculture Updates",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkVWUUtMZGNaN3BTUzZOY1pfUGpjUG5hTnhnTDVvazV5aEpNeTBWYS1aa1VQTjh4TC1sdkNNRThYQ3RTbWFkaTdNSkVHZkJna0Q4S1NHM2RzWi1xc2g1RlpMLXQ1NVNIdzJIU1I5am02aDhqNEVKaHpTeGEzd01vWGRLTG41ZDVCZGQzQnh4SmlYS2FYU1ZVSDZ4bjhfUQ?oc=5",
+        "domain": "www.wkdzradio.com",
+        "publisher": "WKDZ",
+        "publisher_url": "https://www.wkdzradio.com",
+        "language": "",
+        "seendate": "20261228T185653Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Is the drought over in the Triangle? (Video)",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TMHRHNlJQMkp6ODFQTjE5ZWlqWUwxbkdfTkFuWTA5QXN5eHV2eXdCTFZHMGh6Q0duY0tDMUxGaEV4U3ZkOThhdlFFblkxUjVvRkhsbXUxT01JTTBZcE5oc0gxdXBfMFRNV3p1eVd2N2VpTGJxMkIw?oc=5",
+        "domain": "www.newsobserver.com",
+        "publisher": "Raleigh News & Observer",
+        "publisher_url": "https://www.newsobserver.com",
+        "language": "",
+        "seendate": "20261228T211711Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Climate Innovation: From discarded T-shirts to acoustic panels",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGlKckhwZWNxSHpfR1FmNFcxckpzeDZMS3RhSXZiWGNpSktJQjU0bTRTU0otQzZRc2g3dVN1SktNNnh2MG1PQ2pEQ2E2UUotLWYzeGF6UHBTQnRWZXZIWUVZVWRDQjZVcm85MEJQSWwxM3gwNlRsMVdWaEZvNHByNDdVMGZlMTdNZkpzT0k3S2I0Y192T2E3cmVn?oc=5",
+        "domain": "africarenewal.un.org",
+        "publisher": "UN Africa Renewal",
+        "publisher_url": "https://africarenewal.un.org",
+        "language": "",
+        "seendate": "20261228T120000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AG Nick Brown on how WA climate mandates affect power rates (Video)",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WYzJ5a2pFRXcwVUFCVGVXWVUwTy1wTkYtM21TQnNmQjNfUm5oN1g2OTlVSlBSZWNGUnFlX21qTG5DS0NZUjZSTFRjMGNmeEhXdWR3NlNLNFBuZzMwQ3AzOXQwcVBlZXRuTjFTcWtHa3NTNF9QcmkwVEM1VlNyQjQ?oc=5",
+        "domain": "www.theolympian.com",
+        "publisher": "The Olympian",
+        "publisher_url": "https://www.theolympian.com",
+        "language": "",
+        "seendate": "20261228T125500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Bringing Agriculture Education to Every McDonough County Classroom",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcE9vaUVHd1U2WWJ4N2Z3T2xxVUhPQ2I1SEtzSHFVMmRJTmdPdHZrSUl0M2pkcE1YOVJITWNwZkpEU3o2RHRaN2JrM3IzeHZuYzI5a0NIcFpGelloWURiTFdLRDRqYUxXTXFKQ1RHczlZTk9MRm8tblR5LXk1amVkeEQ3bXJwRkJtUjNrQWVySDJxSXZHQkpoT2hrMA?oc=5",
+        "domain": "977wmoi.com",
+        "publisher": "Radio Monmouth, IL",
+        "publisher_url": "https://977wmoi.com",
+        "language": "",
+        "seendate": "20261228T115656Z",
         "source": "GoogleNews"
       },
       {
@@ -136,6 +326,176 @@
         "publisher_url": "https://www.npr.org",
         "language": "",
         "seendate": "20261222T144321Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "South Platte River Basin #climate for the week ending December 28, 2026 #SouthPlatteRiver",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQancwUU43V3ZPZVppWkgzRzdMcHMyQU44S2lfT0V0QU0wNXFTWFc3dWhwZU1uakQtVURTUkRweHZxTlM1YWp6ZEtsYXFGWndhbV9wNTFHYmhWTnVPV1dTd2d1b08wZGh3aEhCVi1yR0Q0RVB6ZjlPY1RJOTJwM1BZY2JUMHRhemZQX21teDl4M2U0c3JOZXktRWJBWE90Tkg4bldsVHRvVWhlbThnYXdhTDl5QkhCazFRR1RyWkNsRkY?oc=5",
+        "domain": "coyotegulch.blog",
+        "publisher": "coyotegulch.blog",
+        "publisher_url": "https://coyotegulch.blog",
+        "language": "",
+        "seendate": "20261228T170418Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3QTlXNnd0Ul9QTmd4UGZUVWJxTWVuUjdlSUxVUHlxbDFGOTVwWWkxUkgwdmViOTFQREYzbURhaVV3TUNsWVhBRkdZUnR2Uy13OXdQeHlsQ29BY1pMVTlodHdBWS1XXzl2TkVJMWRPaWJ6eTljVDVfRjE3TUdTREU?oc=5",
+        "domain": "www.theguardian.com",
+        "publisher": "The Guardian",
+        "publisher_url": "https://www.theguardian.com",
+        "language": "",
+        "seendate": "20261226T110200Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The 49ers are in the midst of their longest touchdown drought since 2018",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWDVLYXZXc2ZtdlQ3dktoOGFaUXFaRmExbENHTzRMT2V6TWJtVUZuSS1GeXNKTGpOdVQxRUJJN1ViUWc5SWJlTHU1LTBtLTIwOTY1UllSVnBDR01RN240WExhSlhHWXNrb3Exa2lhV2d4eW5iNFdWa0F4Y1VzOUNMYUc0c0V3d2xsVFhJQ3B6aFZMcGJISl82RXR3WFNub3pjR1hIZ0VodDZfVHhmOW9wTWVXREdvb1VXckxhbUpwdVNLeC04OXhwTlRGZHI1d0t4T2hr?oc=5",
+        "domain": "www.ninersnation.com",
+        "publisher": "Niners Nation",
+        "publisher_url": "https://www.ninersnation.com",
+        "language": "",
+        "seendate": "20261228T190100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2F4YmpnVGVPMWItNF9rWjBjbkJOZUkyQ1FudjVBRVBjUHJQTWFGOWVUTTR1ZUpOMUVUZlJxVDYzeFlRODBpQmg2dHEzT1hBLS1rQnhVcU1lbmZGVjRDa05qRFJrYVNqWEptNVk1Q1Vic3Fld0xRUV9QTHhjeElUR2tkZFdXaGhTdG96YnBPYy1JazhiaUR3NzluVGI?oc=5",
+        "domain": "www.nytimes.com",
+        "publisher": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
+        "language": "",
+        "seendate": "20261228T144631Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "127 Food and Agriculture Organizations to Watch in 2027",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0RhZkRGM1Y0bV9LVXhiallfMjNzbkhXbUtPWXZSdHhDZklnMUFCajRETTRHZlFXNDhlQWxQX0tJbFV3N3BLQS1NaDBSQmNueE5taXV0RU5TUzkxWTVUNl9reXNhcGdUTFNMVERCN2lkano4NFc3dThBNE1hLWtzTzNQQVJYeXE3M2xITktCUHQ0QWxO?oc=5",
+        "domain": "foodtank.com",
+        "publisher": "Food Tank",
+        "publisher_url": "https://foodtank.com",
+        "language": "",
+        "seendate": "20261228T110008Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Texas emergency chief to remain in role under new governor",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1V1Zy1aX3RFbXpJVG9wb29oeHF6eFZxeGMwdWRoaThpbndQS3Z0NHcwX0s4ZGNKdzZhek9iRFk2cDRxbVlVcDdKd24xdE1MTVdpeXhNcWtHYW1pQW9oQVFmRGQwRkV3OTJwU09WQlFGQ2VpNFR1RnZCWnJ3eG9EZ2hVZ0tvZVgyaWxuZmxhYzJ3c3pGZTB3eQ?oc=5",
+        "domain": "www.texastribune.org",
+        "publisher": "The Texas Tribune",
+        "publisher_url": "https://www.texastribune.org",
+        "language": "",
+        "seendate": "20261228T111143Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "As 2026 ends, Maryland is behind on its climate commitments. Here’s what’s next.",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWElrcTFHdnU2NlItRWxlYWx5WjRKeVV6eW9QMnlrVzIwZmVxMy1PWE16TllZTFFiNnhBVmZCaVB5RVB0cktHMDZRMXhTR2NSQWdHMWFsNlk2MjNTRHBDWXBIMUczaEFEbjJBem9xWUxTT0hyc2ZFSHZPM19HVU9WNUJiYlozRWgzSjRTS2Z0R2RMc1VYWmc3dUhfRVcyR25VSld0SWI1djlGQzgzeGFLWFdSTEJPS0hwRUhYT3ZTYXQ1UEEzTHA0OUc1VUtfc21tODNFN2dwczBCZVk3UVFOM0JaVDc3clRSY2FoemZXMF80ZW9zZVFOeDVocWRSYVJBcC1DU2VSNXRvTDRUNldWOW5QU2Q?oc=5",
+        "domain": "www.fredericknewspost.com",
+        "publisher": "The Frederick News-Post",
+        "publisher_url": "https://www.fredericknewspost.com",
+        "language": "",
+        "seendate": "20261228T222500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "How climate change is helping trees fight climate change",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFY5b2JiNUZ0TUxlLTVTWUJ1bDJfRWtoWVBTcXMzQUprOVRrOUhQejI0YmNpNHFDSFlURzZfUE1ZODZ3eHNJajlQWkRQTWhfTmh2VkROYXY1bEZjU0FsN0JjZHY3LU9QYk1UaEN5bV9ESzYyZ1NnNjR0S05yZ3ZhRFU3ekZodEkwel9jZmh1a3poUTN4QXhCTFlrZWpLUQ?oc=5",
+        "domain": "www.fingerlakes1.com",
+        "publisher": "Fingerlakes1.com",
+        "publisher_url": "https://www.fingerlakes1.com",
+        "language": "",
+        "seendate": "20261228T210000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Climate Tech’s 2026 Yearbook",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Zbk1INGNtNUtqbV9RMnBQc1RWMmJwbnhkdVJuR05FRVpqSkotU3BmMmFRLUNFVWFNLWFYQmJsVzN0Z2t3MVdWYUdpaEI1VjVObDMwYjEtd2xLMUZMMmdaRVBKMVh6UQ?oc=5",
+        "domain": "heatmap.news",
+        "publisher": "Heatmap News",
+        "publisher_url": "https://heatmap.news",
+        "language": "",
+        "seendate": "20261228T203434Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Howard Lutnick mocks climate science. Scientists push back",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHUwdkpZZGlBamNNN09ORFZ2Q2lBbVBDU2JtSG1BU0NkVzdrWW9xam4wR3BOS3BiU0doTEVHWnFUbzZCcExqT0NaZGJYQmg5VVRKY0JJRy1QLWstd3NrS3hyTzJldmlGVDU1N21JdDdKQkc5T1lXaWtEc1BQSE5EYnNYVE92MThMekRXOTlRQXZfNFBIV1lTY19jMzN6cDc0N0UxcW01ZW4?oc=5",
+        "domain": "www.usatoday.com",
+        "publisher": "USA Today",
+        "publisher_url": "https://www.usatoday.com",
+        "language": "",
+        "seendate": "20261227T174400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "2026 favorite stories: Resilience, ingenuity and grit in agriculture",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVZiMWp5ek1mVnVqVjl5eFh0ejJPODJIYTlfNkZoeHZrUzdUSTBvSy1uQ0pVN2dnN25xczFnQ2kwRzVGLTFTVEZ1X2hoeEN6bGFNOExsYkI2VlJBWTlMdDVsZ2YxRXNocWtoUWdqcXNpRG1XandULXZsamRYM3BsODE1VnJHSWJTOEFhXzh0Z09hdENhNWNLMjNGM0l5NnBqcTVPQThtQkE?oc=5",
+        "domain": "www.farmprogress.com",
+        "publisher": "Farm Progress",
+        "publisher_url": "https://www.farmprogress.com",
+        "language": "",
+        "seendate": "20261228T135726Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "How much do Washington’s climate policies impact your energy bill?",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80d1VtV1VnMVl5NElicEdiX2p3UFdHaUhZcVJhcDN4bFoyTXdwTGpodmEtQ0tRQTNWbG11cGliejcxTTJyWjlVVmdHVld0TW90b0xjRk1ybkNuaEpyRXVoYnk3YktlbHhnMUdBRtIBbEFVX3lxTE4tVlByNFBxRnlpQ01vdnI0R1hzRFAtT1RFRExNMzRsWnFnYkZQTVlPczdERzhyYll5WWd4b005VEZnYjhUaVR1eG1zcm5DVzJPdlIyRkk3QnhhUjE5Q2xkNDNiVkF4cEEzMF9UZg?oc=5",
+        "domain": "www.theolympian.com",
+        "publisher": "The Olympian",
+        "publisher_url": "https://www.theolympian.com",
+        "language": "",
+        "seendate": "20261228T130000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS0xsM00xMGtRVXEwOXhBeGdWM2dzNkxyTDFpMDYzdTdiQVh1UktXaVpWVXFQby16NzhIT1p2RW9kSzV1SjRDUlI2RTlQckFjbHI2RV9JN2FKNGhBa2U3YWdZblhMU01TbmdqaFZqWXZxc1JVWVp2Rk43c2tjQjhPbG1lVS1Ba1diTW1GbTFpNHlDcUNwcE5mQU5MRHpwd19ZYVREWVdNY1dkS2c?oc=5",
+        "domain": "www.theguardian.com",
+        "publisher": "The Guardian",
+        "publisher_url": "https://www.theguardian.com",
+        "language": "",
+        "seendate": "20261228T123900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Report Highlights Chemlali de Tataouine’s Oil Profile and Arid-Climate Adaptation",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHBGUmVScnNtVXdiTkZXWXZhZklOLXo0NUZXVzNCWVpCUE9nYWxWRE12ZklhdmtwQlByOVRacWtPZWoydEdGRjVzYVZ2ZkpUMUd3U214MVZiOExZT055b2RuNGg1MkVxbHNDeldtM1hEVzdjVF9yQzNZUkFHOUV6WHBtUkZ1aHdSazEzRlRZV3dwM0VWWG5MYkZrVGRSSjVCNTB2YVVoekJfMWYyejlWbzJUUEUweXZZSTlQWlIxbW4?oc=5",
+        "domain": "www.oliveoiltimes.com",
+        "publisher": "Olive Oil Times",
+        "publisher_url": "https://www.oliveoiltimes.com",
+        "language": "",
+        "seendate": "20261228T172800Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cobb climate summary & weather forecast for Monday, December 28, 2026",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFhQUTBzWnpUZlZjX1lsSmNlUVByRGN4RWthUVNwNXhlNGlMVDVONGNTWnI0VnJZNmp5MDdxQ0RBZGNscHdPTm94Y0k0aUZicFlSV0Zva2lhc2xzQkxVRkRrdWh1OXJuTjVOQ3E2aXR5cWFYZTZLeHhrenJycGl2NTNrTXB2d2pEdVNPU0ZxSlhpU0dTSWN5QWtKT1NjNXBGV0JJWkFpZw?oc=5",
+        "domain": "cobbcountycourier.com",
+        "publisher": "Cobb Courier",
+        "publisher_url": "https://cobbcountycourier.com",
+        "language": "",
+        "seendate": "20261228T111952Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tornadoes May Increase 30% Across US as the Climate Warms",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWhtQVBHQmQ0MlpkMXB1NmYtZzdjTXljdi1sb3RxY09OS1hnQXJjSXI0RlJucnAxeTJtM2MtR1hwZ3NMYVpaUmVYSWNJUWZ0eUxlaVF4LTZXV1hKYzlYRWpnUzNMZ3RXWUNuRkpTdGdmaW40bjhxTlhwZTQ0Y3lzME1haElWbkFxcWJ1LVppMGE5cmZOOGN5WUlFdHpzTm5qNVVmX0dpaTVrV29Hd2c?oc=5",
+        "domain": "gizmodo.com",
+        "publisher": "Gizmodo",
+        "publisher_url": "https://gizmodo.com",
+        "language": "",
+        "seendate": "20261228T221548Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "YEAR END: Drought of a lifetime emptied reservoirs, dried su...",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWHhDQUQwQ1FoRWtFUDlqOGk4SzlFbkQySTA5ZGVNa1pMVHJGMWNjdDRtV21HUEtwcmNnQ190aVBCaFFGZWYyekI3ZnJxVGZCazRycnAzOFJHMDY1MDdEeXlLTERPalhZYmpTbDRUOTRpZHFUNUN2ekw4dUI3NW5QSHJCZXZLX2lkNFFTS1ZFVUFIX0hGTHNzOXNXdW9hVG1ya1YzZWpULWdJX09paVdyMzZhU2JNZHUydmlyVDA5V0M5WXJBejJGVlVoVjQ0al92dnVF?oc=5",
+        "domain": "www.neatowncourier.com",
+        "publisher": "NEA Town Courier",
+        "publisher_url": "https://www.neatowncourier.com",
+        "language": "",
+        "seendate": "20261228T194034Z",
         "source": "GoogleNews"
       },
       {
@@ -159,378 +519,28 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Texas agriculture commissioner-elect warns of pest he says could be more damaging than screwworm",
-        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPckFZaVZhODc2cF9EdTNsN3RWTHM0ZUl0SnpxZTlRVGprSG1UZHlIeGQ1LWxlaWl5aXRsYnFEUGp5OUpmVmtTWHU5ZXJVM1YyR0ZTSzJfd0xJWFM0M3lqSGN0aE45SGVlMjc3MXdVUjFvSjcxQmFYRjBQaENPTE1lQVppZkN1bHN2cWZOMGMxRjFycjNUc2thb3FjV0x4LVZRZ21ZMTJkYVZtQ0I3aWtHYl9zaGpCZ0Npc0p5bUhVZUdlYmY5Q3JGeVFKWVBIdUE3VjdYUWRMOUl3b2NFZmVyQ0NDVFk1U3hLNmRFcUJYUGtDcU13WVBhazR4ZEF1LWRfdHhNYnljZHhPR3FoZ01pQkozVUd6ZTYxUnFDTnoyQS1TSFZtMUdYZVV3U0JINFlWeUlrNk80TQ?oc=5",
-        "domain": "www.kiiitv.com",
-        "publisher": "kiiitv.com",
-        "publisher_url": "https://www.kiiitv.com",
+        "title": "Climate Models Project Shifting Echinococcus Risk Across Tibetan Plateau",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3U1U3hfVjB2VHpQUUZ6RENiYTNpOEp1VzVUYmhQTXJlOXdpa0ZQN1ZoekhHZGhhTzV1a1IzY1dweXlHWl9OT0YtMVdRa0VFNW11blpqZDhud2tRMEVabHVqMmYzVkRwLWUxMHYxemg4WXNZX2JraURtRlhuLTFsbzBfR21FRy0yQzJLX2ZrX0ptejRjckVuMGhhZDBpdw?oc=5",
+        "domain": "bioengineer.org",
+        "publisher": "Bioengineer.org",
+        "publisher_url": "https://bioengineer.org",
         "language": "",
-        "seendate": "20261228T042046Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Climate Pushing",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vOFRRemZKWUJ2S3FDRjJGTV9TeDN2MGpzcGdXQUw4TEs3ZTBVMm9qbl9vLXU4U0ljVmZQV2VnVDJLNlVUbFU4eTFEWE9rMUgzYTFDMTJ1T0NPaGFHMUZOVQ?oc=5",
-        "domain": "billmckibben.substack.com",
-        "publisher": "The Crucial Years | Bill McKibben",
-        "publisher_url": "https://billmckibben.substack.com",
-        "language": "",
-        "seendate": "20261228T022308Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UCF Ends Bowl Drought, Dominates Minnesota 24-3",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbUY0MExrLUYwbVFWRDh0aldGZnJsb3VQUE43ek1fVXEzejRpa0xNMllFSkVQUTVPQTRBM181Q3pCZzRyeVhBeHV3SUNNb3RmdU40bnE0NEZyVUlPZ3h0VEZpX3JSdjRRQTl0VHdVSlZFZkdkM3NqMGV2eDBzM1NwUlYtZk9va19WVl9xQjhNVGI3TlhYM3Faenc1eDlLQQ?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "language": "",
-        "seendate": "20261228T003200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1hYUXptbWxtNUVrWFdTMlQ3bXRpNy1OeklycmRzSkEwQm9sOVkzQlhsQnVrY1RxOE9jZUh6Rm5IXzBzQktUQkpYa0JpdFpZclN0LU5pUW1MTHFabU5oeEJhSWtnZGpZTlExbnB4eldsYzlMdnpVRUZfZHVPcnM1RU1jMGZ4Y1hCWFB0NGFDYVBoZDB4bjZhLTFtT1ZRUVlsYk1BckpNLWpPc2Vxa1JYcUNNdUQtV2JQR3BV?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261227T194958Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "There’s Still Been Only One Truly Great ‘Cli-Fi’ Movie",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOG16LUZ3cThMWFVydlpwZVlMTVNGbHh6UlpYQ0ZlZE5mTGVKeFhhYVVLZDhzZGRsckN4bGpQdXU2Z1lBekVfV0hibEw5TVJYektVZFNIRnAtVTl0R1VqVGZQNkFwWXgzc1F0MHh6aDFyQ0tiT3hRNEZBdEhtc1ZJRjE2U1A2ZTRvRi1BdjJheU5VSTc4NGpsMjR1SmtSckNwUjg3YldIYl9RWTBMak9URlJISUNoQVU?oc=5",
-        "domain": "www.bloomberg.com",
-        "publisher": "Bloomberg.com",
-        "publisher_url": "https://www.bloomberg.com",
-        "language": "",
-        "seendate": "20261228T050000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3QTlXNnd0Ul9QTmd4UGZUVWJxTWVuUjdlSUxVUHlxbDFGOTVwWWkxUkgwdmViOTFQREYzbURhaVV3TUNsWVhBRkdZUnR2Uy13OXdQeHlsQ29BY1pMVTlodHdBWS1XXzl2TkVJMWRPaWJ6eTljVDVfRjE3TUdTREU?oc=5",
-        "domain": "www.theguardian.com",
-        "publisher": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
-        "language": "",
-        "seendate": "20261226T110200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "San Joaquin River Conservancy's strategic plan lacks details on funding for fighting climate change",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUDZ5bElYMHF2OWFSbloyeWNnR3JKaW5yY2hIR2Y3SE5GWHptdEV5SmprZmctU0doOWxGTjFITk9DcTAzVjA4dk9NdTQ3VXpoSUhXU29zbHJPYWZoczlPeHZhTVppelBhcUlvS3NUV0FXcTBoYWNheUtiUHZybklUTzBWbWNxV2N3dmhBVkNEY3dabXFGVlRjdy0yNkIwQUZ0NU9xejZMOTlXWU9aM0FVS1gzaU9DVkQwbEFlWUVEeFZIaXBGYlVHVVIydGNEQURDcE9zQ1VzYVFjQzc5ZThBTlNkZ3M?oc=5",
-        "domain": "stocktonia.org",
-        "publisher": "Stocktonia News",
-        "publisher_url": "https://stocktonia.org",
-        "language": "",
-        "seendate": "20261227T170000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Dallas weather: Worsening drought grips DFW ahead of brief freezes and warm start to 2027",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFpQb2ppMWNnYWQ2RnFFOE9KMHpXcHk5SGo4SXdoX0YzaUJhX3ZmZVhHQ1VOSkJMbmRYVEVxY3N2bDRGLWh5QVMxN2lzUnQ2dmZvSHNTRW9YMWd5blEwVDVxb0NEeG8yV2U5QXVKeE9ZWjg1cjQ0WG5XVjVvdDQ2dmE0TE91cmFYb1BWLVZIZUl5aWU1MTJrcU11RUpWdC1FekRJaDBtNXJGLVdIa2JVcQ?oc=5",
-        "domain": "www.fox4news.com",
-        "publisher": "FOX 4 News Dallas-Fort Worth",
-        "publisher_url": "https://www.fox4news.com",
-        "language": "",
-        "seendate": "20261227T135528Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Maple Leafs' No. 1 Pick Gavin McKenna Hits Rookie Scoring Drought",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaUJsNVk1MTVwb09YZVRyRUFzS2h1UHotLTA5N1VOa1laeWttUDJKVE9tN2tZdXFiU2hpay0xTWF3MFBRLXhUWWRsUnlpUXNIYkg2aFlwdEY5TnZGVDd4S3gwV1ZFOTEtTWJ3b1JwTHRvTm9oMW15MTBuNUl1dFNRY2hBcFJCMDJfRmUxcGxZSmRCRHZWNHNTcjhwV2Y3Q2s3eWd3YlAzT3R4bnF6LVIxQ04zbGhMWk5VR3Y0UnU2M2tWbzZPbU0yX0JHWkFKOUVN?oc=5",
-        "domain": "www.newsbreak.com",
-        "publisher": "NewsBreak: Local News & Alerts",
-        "publisher_url": "https://www.newsbreak.com",
-        "language": "",
-        "seendate": "20261228T051328Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Springfield, Agawam, South Hadley among 14 receiving climate change education grants",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa0c2dFNUM1RiUkx6cVctSnZDOHBCZWdOX0lMX3ZvcTROVnppWElkX21mNi1sS1JCQ3V4UkxyWENQT2I2UGNURVNuVVRHbFhQMzFsdk1jZEVEaHBMeFZlVXhEdUhVTHA1bTBPQjNDOE1IZ3JGZTF6VTQ0Z3hWRW1HaGQ0SDFCSlk4ZEt3RkpzeEV6LUJ1QjJLOHRGNTZialA5RkE1NzRHYUdsVkcwa3JUaDRaUmdHdkwxMjBGbldOWHcwMHlUZnQxVjJEdVA?oc=5",
-        "domain": "www.masslive.com",
-        "publisher": "MassLive",
-        "publisher_url": "https://www.masslive.com",
-        "language": "",
-        "seendate": "20261227T175800Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEctX2ZXYXZSUUZHc0pKcmhwcEs0WURDWVdrYnFJSHVHaWl6SjE0eGoyRG01cGdPcVFSVjlMb1ZkdU1vYkxMQUZCNHBsT3lrTkNHYzdkNlRMVG5WeEhuMWM2aDVyajNnVmcwRUhmUUdMZUhLSU1XVzBHWllMeldSMTJQX281RXVYRGlWRjB1R0tQMkIwYnNUeTVmQ3ItWDl5ODVv?oc=5",
-        "domain": "petapixel.com",
-        "publisher": "PetaPixel",
-        "publisher_url": "https://petapixel.com",
-        "language": "",
-        "seendate": "20261227T160003Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Photo gallery: Felled trees, oceans at risk and invasive species mark climate tragedy in 2026",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42X1V4Nm1kLXBWaFNSVUo5cFlSWVVZSkI0NktQUmNYeDctLW5jN0tMeDI4emJMTjA2SEpRRW5PRmMwNk5zVFA2OThGVl81VXdDbF9pUi1nWTBTVlJJamZLcHI5UUNjcEVrZkFHTXB2bkJTZnJLRU1hUEpB?oc=5",
-        "domain": "www.bostonherald.com",
-        "publisher": "Boston Herald",
-        "publisher_url": "https://www.bostonherald.com",
-        "language": "",
-        "seendate": "20261227T151150Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Dolphins just ended a nearly 439-minute lead drought vs. Chargers",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUE3eXBIcDdHc0VuOVpzSEoyQURzbGh2NEd0OWlfQzFYRGp1RXFLT2VZR2VhVDB3SERWRDNjT2tGckFtMFU4X09rd0FISFZYNDlaQ0h6Qm4tWTNYcjk5SUhBOHA0M3BSa1hfWE5ZYjZQZjJuRzZIMlVoa0FFTm1laEdfR2g0NHd0Umk4?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "language": "",
-        "seendate": "20261227T215529Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The inconvenient truths about Oregon’s Climate Action Plan",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaDM1cXlRT0F4eDVSWW94MDctVzJuTmpMY3RWc2RGUGZhWEUyVUZsZmVSSVZUMU0tNGVNd2lPRlZyTXI0VjZpQ3hOTjl2bS01S1NtN3M4YXRnZFBGc0REN0piY0s3amhWeTlCY2QxTkF3ZWVkU0h0SW9hUFhLeVlLSjQtWjY5aDdCVUdPbmhtaGtkSnFlME9mOWxsU3FyR0ZKMGNfSHNwelV3N3hFcG1FeGYxX0VvQ0N0NEVr?oc=5",
-        "domain": "lookouteugene-springfield.com",
-        "publisher": "Lookout Eugene-Springfield",
-        "publisher_url": "https://lookouteugene-springfield.com",
-        "language": "",
-        "seendate": "20261227T180000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Layered cave rocks show ice-age climate shifts took centuries to unfold, not decades",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZHd1R015VVlJVzNldjAtNTVSU0JKYXpjbG9hQVV0VHkwbjlYOFZwQUsybl9NbFo4T1lfRFZ1RHFfX0hhUGQwOTdjNjl2VmhZU1JPQVRjWGZNMmVvdF9IcFY2SWxqLXcwV3NjeEhvbEFONlJJRFB4RXVMUWFldlEyaFRobnV1WDd6TjZ3LXZnUEtXQjJya2RWUnFSZUsxR3lsRWRqNzRJOUtacUZrZG5HcnR3T3o?oc=5",
-        "domain": "www.earth.com",
-        "publisher": "Earth.com",
-        "publisher_url": "https://www.earth.com",
-        "language": "",
-        "seendate": "20261228T045021Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Exit drought fuels 'zombie' fears: Story of the Year",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWVR3VGVxS0VhVmthbWtncGh3eW05RTc4eDVBTnR5SkllZU9jaXpZN0R2LUozUDZEWUlOQXRIQmExQ0cwcS1WTkpXYUtaYVZBeEdneGlQM2xiNDd5c1hCdUcwTHpJbG13SUNLQkxHTXpHcDAtTm5vV256azhvRmE3T2tFbkZYS1RsVlY2VGt3SEdUQ0laNWlpUg?oc=5",
-        "domain": "www.privateequityinternational.com",
-        "publisher": "PEI Private Equity",
-        "publisher_url": "https://www.privateequityinternational.com",
-        "language": "",
-        "seendate": "20261228T000556Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Letter: Climate Change",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3lhNHlKaktfZEZoc1VFNHR0MmItOU52TFo5T0lybUh1UnhPVWlEQ0tvYXJkMUlDZnplVGlmMmFlZ01sYVdRT3R1Mkl2eXhwTElXaHVGTFJOZkJTSmNnRjJkN0s1enYwUFdUbnlWbTNjNWIta3BJMkJjM2xjeVQydWJ0YkY0ZDRwNi1xYzkxQ2dpdms5WXgwZ0t2YmItX3BuUHBhS1pvQVFSRmk4TFpIQQ?oc=5",
-        "domain": "www.nrtoday.com",
-        "publisher": "nrtoday.com",
-        "publisher_url": "https://www.nrtoday.com",
-        "language": "",
-        "seendate": "20261228T054500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "West Indies bishops press climate justice and church renewal in Christmas messages",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEJGY2xPdGoyTGozcHlCekFhZHNxUEluM3hVc3FBWl9kRHdGUmg1ajRtRXdWejRGdmRtSmZlMHFTNGpfbW1YdGFKa0puTVVOY0ZYcHpVX2l4Qk9GaldvQ3pET2ZWUFl4UTFpM2p0cjBvVWtkSTNLcEhFZ3FKY3gyTFdzeGhXRFViQlZRM1hHWXFtdkpIVkt2ZDRGQ0NBU2NKLWctTlVibFlrUWJORGhTTGpfcnVrZw?oc=5",
-        "domain": "anglican.ink",
-        "publisher": "Anglican Ink",
-        "publisher_url": "https://anglican.ink",
-        "language": "",
-        "seendate": "20261228T040557Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1dXdHp3czQwTUNnZjliUm03Q09JdTZXX2wtQkhXSUZjMHJVcF94UEI4VTdkcDZpSkkwUC1jUllhMmx6Y1VNdlBqYXVDYTJJLUFsbFNVamY3RHBMejg0RS0xLUh5Y2UwZzZNYzN3T0Z3MHRGQVVSeHJuRG9obTdlWkt5M0ptTU9oY1cyRXdOMjVadk5wemtuUHlFRQ?oc=5",
-        "domain": "www.nytimes.com",
-        "publisher": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "language": "",
-        "seendate": "20261227T100141Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Daily Low Temperature in Austin December 28 2026",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZFNodzl2dUVuSnFaSndHR0paNV9xMGJ3M1lCNkUtMGNaUzhtdGwxTjRGYnJHTE5rcWUxRkNxWWdJX1piejRSSTZGY29ETzhpS29aTGJRemFPLWNxdFFpNmRoU2ZZQ2RwLTU0aGZXV1BXa2VyM3B5SnBBY1BQaGpIbzUtN0V5anhjdDNZUmVYODBWWm12c1pqdy1YRFFRVnIxaEtnY3hvQUR3SFFHaVJLY3gzZUxGUWFEakpERDBTc3U?oc=5",
-        "domain": "robinhood.com",
-        "publisher": "Robinhood",
-        "publisher_url": "https://robinhood.com",
-        "language": "",
-        "seendate": "20261228T053409Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Daily Low Temperature in Jacksonville December 28 2026",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTU9PZkJvS1pkekJBaXUxYWowczBIb1o4MGplbjVFRzcxZm1MUXJfTU11OTEycV9ZS3BhdUo4ZmZ5cjZUcEVNOGRPNzdRUExuM2VyLXpWdnFZUzVoYzdvMmFBalhRV3BTUHB2OHJYbUNuT0Nqdkc1SF81MXgyQXY4cVI2RWhYZHlNYW9kQmI0dHY0T2NUSklzVzFGYUJmOHpYb05MTVBvR18wMk9tZzhJU1NwWFAxN2J5QWFLRkxjVVk4M2ZnTmF0VA?oc=5",
-        "domain": "robinhood.com",
-        "publisher": "Robinhood",
-        "publisher_url": "https://robinhood.com",
-        "language": "",
-        "seendate": "20261228T052409Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nevada Department of Agriculture invests $2.4 million to strengthen food security statewide",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVpUNHF2R1NGaTlnTWRqVjBWQWVWX202b1R5QnFiZVhnMW5KNEV4T2poZ2R5aGYtSG1sMW9XXzJrQV9CQ0lmWG16c3NRNXBvODRpMWdWclF2RENOSUlXcXNjR09yVlJZd3R0b1FvVjVwY01WVU9HWUlKM2tBdzRaeU5uaDdmQUpsYkZTaE9ZemQ3ajhIVFNoeWMyc2UwbmQwU2s0VVlVZXB2RkRpdG5ZTS1mLS15LXR1MVJfNzFZWQ?oc=5",
-        "domain": "elynews.com",
-        "publisher": "The Ely Times",
-        "publisher_url": "https://elynews.com",
-        "language": "",
-        "seendate": "20261227T224824Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Andrew Cristall scores eighth goal in 12 games, Lynden Lakovic snaps 10-game goal drought in Hershey Bears’ 5-4 loss to Penguins",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObHJDRHhoMVo0UFVhbmxPTVdiTkhWMzhTS25PY0htemJVaUZsZDk0QzlHQV9KOTdJVnZNUy1yNERBMjhFaENySGVIOXR6cXFNUTBaODJNTmxFVXVWdnBXYnA4ZTN0ZS02MG9fQkVZNEMwX0U0X0JXMzVQb05NLVowSGItWm51MGJHUTdjZWVUZUx3SG5Qc0RxUmpObXZoek4tZkNGa3RBSUJiTjctcjUwa1lTcDNqeE1vUzdpdGhoRS1yRm41QlZB?oc=5",
-        "domain": "russianmachineneverbreaks.com",
-        "publisher": "RMNB",
-        "publisher_url": "https://russianmachineneverbreaks.com",
-        "language": "",
-        "seendate": "20261228T035657Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Top Stories of 2026: A Dry Year Tests the Community with Fire, Drought",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHNqT2N0R3JTdWlYajNsRWpHcEx6RWx3M0tRLTRUbWFUSDJVYlNDZ0FnSzJpbFZ5NWN6S2N1ejRNMWNiMUcwTkRDUmhaMEZPU2RoN1ZIWHBtVnozNFhYd1lQa1JOeFc5bkZmdnZvRUt2QmVQMzlreFc1ekQzV1dtZ3RmUzIyTVM0bnMtdWEtRW9nejBFSWo1c0FmaU5WOFVMMGt5NTNvaFlFMEJ0UGhKc0xXd3NoQVk?oc=5",
-        "domain": "chapelboro.com",
-        "publisher": "Chapelboro.com",
-        "publisher_url": "https://chapelboro.com",
-        "language": "",
-        "seendate": "20261227T231126Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEo2dHFuU0c3SE9yeEtwc3Y0WkdJRlVuSmRHQ3pyR3UxUVdxRlRnNzdVUFJXa1JTc1hYTG1vUW45YWtXSDFod1hXR2pnaTZvRktEYW1SMGZuM3F4d0xIeERvTUh5M0hibEVFOEI4UTQzTC12SkliRlBkXzVaNjNYcnhfRmtvQm43WktVYWotQUxZbFBySmFQODktY1YzWmlsM2dn?oc=5",
-        "domain": "insideclimatenews.org",
-        "publisher": "Inside Climate News",
-        "publisher_url": "https://insideclimatenews.org",
-        "language": "",
-        "seendate": "20261226T100000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Detections of Highly Pathogenic Avian Influenza in Wild Birds",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaEg0WVFLTi1wU2RNaThjT3d6UXl1NnNIX0lFZUFXSl9jSU5Cb2g2dEpBdEFjbV9EQm5JcVdBMDEtblQ1TktUWjFzbHNwM2xyMnR1MS14RGlBeERRYU9vc1R0YU1BSlJUcE1HNlVIN3hUX1BEU3hYMC1oMjV5ai1NX1Z0cHN4dGFuREVzU0phQ1g4ZkdUYTdWQkM4eXJIQ1BtaTQ0?oc=5",
-        "domain": "www.aphis.usda.gov",
-        "publisher": "Animal and Plant Health Inspection Service (.gov)",
-        "publisher_url": "https://www.aphis.usda.gov",
-        "language": "",
-        "seendate": "20261223T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Rethinking How to Finance Africa’s Climate Action After COP31",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcC1kU20wZlZmN3JjamphLUNnMTlYR25GSWRoQnJDYkZERTlpVE5FcVplZ3laRUd2dllYLXJuXzlNaVZIMFNBYWFjZ1hwMHllQ181RTFoemR4LWhDTGw0YjdwTWFfdmJxQmJtakFiSmVNZURiLWpvMFFRcW1Bb3h0WkcxLV9MQUtGMC1vWllUTXVRX2h5WjJFQUgwdjY?oc=5",
-        "domain": "www.orfonline.org",
-        "publisher": "orfonline.org",
-        "publisher_url": "https://www.orfonline.org",
-        "language": "",
-        "seendate": "20261227T151621Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Which themes, ideas, and policy decisions will shape climate and nature action in 2027?",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGZUSjRIU0ZYbnNsWTcwdnJnVmd3U29uekpJb1F1dEdlTEhmMmxFREVnMUNXa3JPdjRwYlJ0bkhMWEtOUHN5REpRRWxOcmIwMnVVTlJ6ZnhMZTlfYlNCQ21OXzdsWFFPbVgwSlBRUl84UmRmTDhFZVZBUzg4Wnl0LUtGOW9lbkNLWndEMzFmSVlwMks4TnRTY1FMOTZnVFFONTV3SlJaNnlJcnBWWWE3QzZONjY?oc=5",
-        "domain": "www.businessgreen.com",
-        "publisher": "BusinessGreen",
-        "publisher_url": "https://www.businessgreen.com",
-        "language": "",
-        "seendate": "20261228T010600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Could agriculture help shape Citrus County's future?",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTEYzTE4yRVlUd1BPSDR0RmFSWnJsOGF6cWNQem1KRHJCT0NXR1phYlljS0VhYlItWFIzQlozWEhCZjd4NjFyVnRDejlSVGM3bGNHRXpxRUFidEtBX3RUMHVnV0NVU1g2OHhiVi1aTGh3UWdwR1R0a1VtLWlScTgyY2tSWVN5aVN6VzN4a1RPemxGU0ZBMjBDV0tKaUN2SkNXbjBJRlhjNWlKLTYxbWl5dFRFZDFyZVU5NlJPbVFDVS1vdDZFdGx4QVpZTjd6R3RyQ1RuSDNHbkM2VW8?oc=5",
-        "domain": "www.chronicleonline.com",
-        "publisher": "chronicleonline.com",
-        "publisher_url": "https://www.chronicleonline.com",
-        "language": "",
-        "seendate": "20261227T150000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Dolphins just ended a nearly 439-minute lead drought vs. Chargers",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3g2WWZiVDZnWkJQSEZobTJNRW5mNmZoM2RYTUxHQW5HV2dPTXFJa21IQmk2T3ItaHhUbWFlcXcxWGphZnltUXQ3NWd1dTZ1UGJoM3NvQ1FmRzhTczZvSjFHRkE0dThwMFNIcVRtdUUtREJzbUp3LU9YcVItMWR5dVpLSkkwZkdCdVVaUEZqRVJGUVY2d3JOTWZSVWl6cDBjZWtycmx3RVB1ZTRZUHFjZldCaTQ?oc=5",
-        "domain": "clutchpoints.com",
-        "publisher": "ClutchPoints",
-        "publisher_url": "https://clutchpoints.com",
-        "language": "",
-        "seendate": "20261228T010735Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Saudi Arabia, Syria Agree on Partnership to Boost Agriculture and Food Security Investment",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDFfNWJvSkh1b3lDZ091a1Z1YVIyeFBCSVlqTWRmQ1BDd0E1Y09IWW5vQjYzWWpwcUUwZ2tsS3h4N0htYjBYbmtjSnBNa2Q1d1BCWXVoRUhMb1VGNi1sUVNCYnphcG1FZjZrMUtOeTVvVmRoSkFRQnpHY0pod2JvUDZwM1BkU1ZtNE1rSWVObWRQT09oR0VQTDFfbEFPMGl3RUVqVzdIQ3oxRUdHZDZ5TnB3bFJSS1k?oc=5",
-        "domain": "english.aawsat.com",
-        "publisher": "ASHARQ AL-AWSAT English",
-        "publisher_url": "https://english.aawsat.com",
-        "language": "",
-        "seendate": "20261228T055858Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Liverpool players need to ‘help’ Alexander Isak through goal drought, says Alisson - The Athletic",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWxFSnMtZnRBYjNEeFkzZ2hPdWRxWVgxVHJMMUVCVzRaTlNvbjVkOG5GRHNBV0xNdFU3Ui1QUmFrei0xOU1iRDdMMWRubGNVZkRUQkpLNWQxVThidGpfNURKeXNndUZZOFI1Rlo2b2VSb0Y5NThDb2htd3BZTUZKQXpxaGFLM3pPcEFrSkVpYUhVX2xQR1E?oc=5",
-        "domain": "www.nytimes.com",
-        "publisher": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
-        "language": "",
-        "seendate": "20261227T121007Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Chiefs, Patrick Mahomes keep 49ers’ 44-year drought alive with huge Week 16 win",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG5tQUp0aXpfMkJyYjVJR215a2FxUXNRam9ndmR1Nmpoc3VOemgxMm9VX3J2NlVvNHU2Zm5TSy0wdkdVcEpFQTlmUnJZNVp4S2tsM1Qxb3ktQThFZHZTT3JXTUhtZ3pBMDNJa0lBM1ppNnh2TUxrTlg1Z0dEdjVkV1hpcEJwX0djWl9GUk0xMA?oc=5",
-        "domain": "sports.yahoo.com",
-        "publisher": "Yahoo Sports",
-        "publisher_url": "https://sports.yahoo.com",
-        "language": "",
-        "seendate": "20261228T013900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Mild/Wet Europe Weather Pattern!",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTTlSVllVSGo4aWZuc2xCam8zTHV6VE1CUERBQ3RobUM2WWVnQnp0T0lJcUVlOWRjZmNBMkZqUkx6cHpkQk5RcnlOb1A3Z3ZxLXhsOVByMEJJN285Um5OVkFpUWN2dDNvV3FuaGx2bXFxVWtSREJ4SnNlaWc3VEdtMGxhWGNfdw?oc=5",
-        "domain": "climateimpactcompany.com",
-        "publisher": "Climate Impact Company",
-        "publisher_url": "https://climateimpactcompany.com",
-        "language": "",
-        "seendate": "20261227T180121Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AI makes power grids and factories more efficient, but a global study finds it won’t fix climate change on its own",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNS1IbC0xcndwc0xaLWh6eGk3Ry1OSGRzODRBVVlDbDB1VS12QzNpTmVHTWM3SFllUlFXWncwTUlialNQdzNYVkFQcmdIS20yNXVPS3puYjdndkNITDNvd2Y0TmF0ZXhYdlZES2FzcS1UbkpBUTROenNDd0RZbkhxQnZuN2dEZno0ODdXUVhTOFpMYS00MS0zaWtEV2VjZS1HNkE3dmtyNUVfUmpKZHQzTnpndEpPQ1JKdHRhQnNBRW1QUEp4ZjV1NnA5VDlXMkVid1phV1VQMzRHLXc?oc=5",
-        "domain": "www.earth.com",
-        "publisher": "Earth.com",
-        "publisher_url": "https://www.earth.com",
-        "language": "",
-        "seendate": "20261228T051200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "12 Months Of Climate Stories For You To Savor",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHBMVG5COXh1WG9zUkpHU3hLMXVWQmhuaC1vTzdEeXBzZ3BLTl9nN0hsTVJzUHpwdkVZVV9ZU2xQQndNMHlaV2lPYXdRRzJIUVRiX1hlb0NPMWdJQ0luUVdvdDBuOF9GRHd3bmJOdF9DdlhSc2NiVk9CMm9xaVpZWkFyMmxDNmdUWjJv?oc=5",
-        "domain": "cleantechnica.com",
-        "publisher": "CleanTechnica",
-        "publisher_url": "https://cleantechnica.com",
-        "language": "",
-        "seendate": "20261226T223909Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "What a weaker Atlantic current could mean for Europe’s climate",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjFva000V0JtdlVxTWtEUUNFU3RuakxXUUxjOUs5OWo4Ui1Yb0FBdEs0aG1ud3hua0F4cTZrb1FDLTd6dGotcHFrenktaG41dHhVT3JqZk9VVHNvQVAxcm1QRjlhd3NJbmFtTHFCb2RSNzFnTlhVeHo2Wl83TjJSY1RHLUtrd1RHajhOQ0hjQXVrWjVQbWkzUFpfZE1HSGs0NkpFaVpZV3d2OHFNS1IxaDVkU1c1aHBzdFh6cE01eDd1c1BzV3c?oc=5",
-        "domain": "www.earth.com",
-        "publisher": "Earth.com",
-        "publisher_url": "https://www.earth.com",
-        "language": "",
-        "seendate": "20261227T184225Z",
+        "seendate": "20261228T195230Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
+    {
+      "title": "Climate change has reshaped Alaska : Here & Now Anytime",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORHR3RGswLU9GYUlXc2oyOGN2V2tBU3k5UmdVWUNuclBfb21WSjlMcGIxRW5lN0E4S3hPVVJNMEVzaFp0SjBxbXRlYWJFQ0l6cmh0dE9kMmRjY0ZvQU1IZTBkZHZTYVBTZ1BNd2hGVkF4VVlyNzhieGZsSEYtTER6TkxNNXRuQQ?oc=5",
+      "domain": "www.npr.org",
+      "publisher": "NPR",
+      "publisher_url": "https://www.npr.org",
+      "language": "",
+      "seendate": "20261228T200001Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "2026 in environment and climate",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5",
@@ -542,23 +552,113 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Prescribed burns resume in Maryland amid respite from drought",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzNRd1NpZFc3eTNJOHNUWUZOeWFhenBIcVVsZ290UmZsQjhPNXVrc01lRFF3RG40VjA1TFhRQnhScVNVM3ZUNDR2QVUxVGYwT0s0cHQtUUhrcXAtMTQ5a3ZVRm15aDYxbGx2dW1FWF80RHVCX2FWQW9YTVYwdU83aEFPbTJmMUNmRmdJX3FqV1lrQ0tVWnBiUjdmUG9iQVhfTlNz?oc=5",
-      "domain": "marylandmatters.org",
-      "publisher": "Maryland Matters",
-      "publisher_url": "https://marylandmatters.org",
+      "title": "A bright red flower shows signs of adaptation to climate change",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2FjMzJjRTBSQkN5OHhjMUhmNmdpb1E1RF9zSmhSdkJqdFdnMTdxM1lpWjBpMHViazJaV3NGcTRSbWhuODdvWm1HVDF5cUt4Nlg5QkpKb0RqUnBuNWdaaWFjZmZxYVV1dmRDdkxvaHBrV1VUYmdBandvWDBSWFQtdFNTblJnNmhZTGJscEtwMGlncDhaa0o3OUNMZVE5TG5maHFHbWxkdnE3dk0?oc=5",
+      "domain": "yaleclimateconnections.org",
+      "publisher": "Yale Climate Connections",
+      "publisher_url": "https://yaleclimateconnections.org",
       "language": "",
-      "seendate": "20261228T013723Z",
+      "seendate": "20261228T115900Z",
       "source": "GoogleNews"
     },
     {
-      "title": "UH secures $6.48M in federal grants to strengthen agriculture workforce",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FeVppYTlaZXpRUFB6NHhtUHVDRUpqX0tMX2pSLV9yQlF2VlMtUGpRRnJ4MWxLdklleThwWFphOHV1MVhURnVpWnBxR2tLUVJqY0d5RGZ3YXZLSGpxZDVCcUVRVEQ5RXBsZ2FPeEVyTUVVbmFfdXFqSnhJQQ?oc=5",
-      "domain": "www.hawaii.edu",
-      "publisher": "University of Hawaii System",
-      "publisher_url": "https://www.hawaii.edu",
+      "title": "‘It’s hard to ignore’: State’s top agriculture official reflects on challenges of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHdrWDBRbUJMbGtEWmFHU01SS3NMZ0M2dnNIbm1EclRXUTlWMHFnOEpNSzJISkc2REhSVGt1Y0ZEYkRsVGp5TnJQRksxbXRRUktIRW42UDF3UG9RRVF1QmpZQndHVk5kaHF1ZzVIdTltYzlJOTFvTldRbU92Smx2bFlOd1h0d1gt?oc=5",
+      "domain": "www.wpr.org",
+      "publisher": "WPR",
+      "publisher_url": "https://www.wpr.org",
       "language": "",
-      "seendate": "20261227T180009Z",
+      "seendate": "20261228T110000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Migration, Displacement and Planned Relocation Related to Climate Change in Brazil [EN/PT]",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUJRYUNuQkk5ajFyWkdtSmxxMERIdEVLQzVVNy1RRnBldkhKeUx3cEJrVl9pZ3hZcUw4YV9QZlkxRFZKMTRmN2dfd0dKUVNpSTRRU3kzY3ZpdmZjR0hxb2d6T0hYT3dROVJxMzl0c3V1dWdKVmNLZ09zRHhJUnhXNVZzX0NBcFc4RUtPYlMyZTk4NmNSX3RzRm5WTWM5QnFCTDRTcUdhb3E1by1NLXpqbnVnUGYxVnM?oc=5",
+      "domain": "reliefweb.int",
+      "publisher": "ReliefWeb",
+      "publisher_url": "https://reliefweb.int",
+      "language": "",
+      "seendate": "20261228T112353Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Inside the classroom and out: AI, climate change and money shaped education news in 2026 | WUWM 89.7 FM",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRXZ0YjVXV0tGTGFrYlJmcTQyNENoSE94X0tCbzFYNFJfLUZSRklFUXQwa01fclhQcnR4djF4SFJpYVpFbzdEbGIxT2gxN1FmYjVjMGp0UGJqMWtqeXExQTIyR2MzVGEzR2RvczhBVVpoNEViSnpKTktVXzdOcXVzRQ?oc=5",
+      "domain": "www.wuwm.com",
+      "publisher": "WUWM",
+      "publisher_url": "https://www.wuwm.com",
+      "language": "",
+      "seendate": "20261228T170913Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Central Valley agriculture in 2026: A year in review",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaU1lcXlCTE9ob3Q2TVA0bHpGd2c5dnB1ZUs3NGVTaWk5QjBYMlhyb01WMnZiSldXS0xXNnFUTXRQSFVhRlhnME9SMmhUVmJrZC1JazVFekxNUHZMQnVobHZLcWRfR2FyR1VuS3dpbGZSa1NGX0szbUY5OE5pU1BUOU5aRVA?oc=5",
+      "domain": "thebusinessjournal.com",
+      "publisher": "The Business Journal",
+      "publisher_url": "https://thebusinessjournal.com",
+      "language": "",
+      "seendate": "20261228T221457Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Board of Education Listens To School Climate Presentations",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZlQnotNEM1c1dNNjhuWXF3QUl0ZHVhOWlmU085VTFNdElMZ2JodWhiVGQ0T01PaGVaUWRlWHVCMnZOU1RGRkVGWHdHNTh6bVVQWHFsRVdEYTN3Q0MyVzJ2OGlHcjFqcmdxRDJGTC1KT3lDSlktZDJLSTMwSU9mb0lWd2JCTGlyclNTc0pWWWpmdlZrU004LVBTTQ?oc=5",
+      "domain": "www.newtownbee.com",
+      "publisher": "The Newtown Bee",
+      "publisher_url": "https://www.newtownbee.com",
+      "language": "",
+      "seendate": "20261228T180540Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Oceanographer says climate change means stronger El Niños and 'intolerable' conditions after 2050",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1J1UEMyNnBwUW1VQXp5eXluRFlNcnZBTzdIdGhkU25FMWpfWURLb3d5c2QxQldjSjloNF9TUVdnUWNYeFc4MGVGYkJVYUc4azR3dHlRMGN5RjVuZUxfSVduYXZXcnJhdVVUMlMxVGl1a09mTmdVSnpRd0xUT1Y5U3NMRGQ0Mm0tMEFTVFdlaFZsYU1FMFFCMmllTDdoanA3SUxMRHh6X3VZUldJc3dNU1BKT3dUdWxBQ2k4NWJmLUF3NDZkemQ2VEF3dmtJX1h4RWc?oc=5",
+      "domain": "www.kjzz.org",
+      "publisher": "KJZZ",
+      "publisher_url": "https://www.kjzz.org",
+      "language": "",
+      "seendate": "20261228T202100Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "It was carnage: Climate extremes wreaked havoc on Wyoming in 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVZ4VkJTM3ZVNkNvTHhITFlHLUJ4V0ZJTl9WbzJKVWszX0lOemRLT3hCcHNZSG9pZ1F6ZWFvdWQ0cEpxU05ZRmc3TkwxLS1ZazJqMlI5a2J4ZWYtRU1lWGh6cWFGVVFxNndERGFPSGhRcXlDUE1zbjZ0VVM1TTNSNEI0RDBhQjVQN3hHZ0ppaEFWbklPSFNRM2YtQzFVVS03bk1TMDlMWVlKUElSa3JsbFJEUUtBY0huRXlkRF80WWFWWGVy?oc=5",
+      "domain": "oilcity.news",
+      "publisher": "Oil City News",
+      "publisher_url": "https://oilcity.news",
+      "language": "",
+      "seendate": "20261228T142638Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "The Climate News That Made a Bad Year Worse",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmNmVXo1QzI5Mk5aU2tUSmUzS1g3bm0xdEZLaUprRE5YUU1FZ0dvYkFLTHRUbml2bmhGd2JyajJ5bGptSDRfb0l4cnE3Vk11WTZ6c0JfN2xQYkxWVko1TDNUUEhRaWZzNV82cHJId19rVEVubml0OWZqdllYVmdVclBmS1VtZ3R4QmVBdVJ4T1hORDR1YzNwRDdSUE9uUQ?oc=5",
+      "domain": "www.bloomberg.com",
+      "publisher": "Bloomberg.com",
+      "publisher_url": "https://www.bloomberg.com",
+      "language": "",
+      "seendate": "20261228T190108Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Mass. lawmakers reach deal on historic $4.17b climate bond bill",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTlFYWNJZjNGYVJ0cW1XTUtFeFZXS2p0TDFtcTYwZGxjWGhIQ09HeXpkNHE5emJON09hc0djRGQxSEdyMVhyV3VPSndnQnZYOXg1ekVqcTRVeDFSRGpYVU4xZ3ZiaWNick9zSl9pbzNTWVZSdVhpLVU1dEJQV0RfZHFyZ1FuOGxS?oc=5",
+      "domain": "www.bostonglobe.com",
+      "publisher": "The Boston Globe",
+      "publisher_url": "https://www.bostonglobe.com",
+      "language": "",
+      "seendate": "20261228T181045Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Philanthropic donations help fuel agriculture research advancements",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVplX2N4bXRjLUtUVVVpemIzRDBLd1IzTmRrclRyUDgtLWpfTno5QnVDMTVST3llOHJEc01tR0l6RU92a1JjY1A5bnUxN0ZFbkVXeW1ralppaXM2OTBtdVlxSWQ5VEd0al8tSXl3WXJZUGRhcTVMVTNoWFZqaTVySkdHRm5OMjd5dUloQUpFQThHVTNQb2NZRTFyS2lOd3dZTFdJdg?oc=5",
+      "domain": "www.agweek.com",
+      "publisher": "Agweek",
+      "publisher_url": "https://www.agweek.com",
+      "language": "",
+      "seendate": "20261228T113348Z",
       "source": "GoogleNews"
     },
     {
@@ -572,113 +672,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Howard Lutnick mocks climate science. Scientists push back",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHUwdkpZZGlBamNNN09ORFZ2Q2lBbVBDU2JtSG1BU0NkVzdrWW9xam4wR3BOS3BiU0doTEVHWnFUbzZCcExqT0NaZGJYQmg5VVRKY0JJRy1QLWstd3NrS3hyTzJldmlGVDU1N21JdDdKQkc5T1lXaWtEc1BQSE5EYnNYVE92MThMekRXOTlRQXZfNFBIV1lTY19jMzN6cDc0N0UxcW01ZW4?oc=5",
-      "domain": "www.usatoday.com",
-      "publisher": "USA Today",
-      "publisher_url": "https://www.usatoday.com",
+      "title": "Wisconsin partners with Tribal Nations on new climate framework",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRHpjUkJ2d2ozZktKR0pGUFRDZkNkdTQxeHZLbFhOcGt2cXZOMmNaREJiVU8xcWRaS0diSFZoMkZXVzNXLXJFcUcwYkRxdl82a3REclJpSlNHZG56WmFhaGlwY2xJVkduYV9HbnFZQy1WbEtocm1aSXFSdmdQTURzYnVTVmY5a2JyR1RXZXBaQk91Sm81cEFlZmFsUnNDTW1sMzNlWVNyVlVsaUxKMTIwUXBNV1RKdGVBXzVDZHg4YnJaUlJZelpRWTBFWlczbkVUWUc3Qkk3TmVJY0FJQnhOakU5R2NOdw?oc=5",
+      "domain": "www.wkow.com",
+      "publisher": "WKOW",
+      "publisher_url": "https://www.wkow.com",
       "language": "",
-      "seendate": "20261227T174400Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "UH secures $6.48M in federal grants to strengthen Hawaii’s agriculture workforce",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFB6TEU4ck5mc0VnZ0x5WS1rUTU5ZkxkOE9UTThraUk5OEJ1OXV0bmZpT2VQVDJoX1hiWE56NkVyNEFpWmVHUVhHNHZPcl9pdXh2aUpqUFVCZ3gwZW10UzdCVUVBb3BCaU1hbzlXdEdER2FPX0kxcURQTHFMUThhazdCSnRDa3QyX0tkbnNvTnAzRXIwSjk2ZkhMNzlodHpzd0NEODh5UmZ5RGxDdE13Wi1uMNIBxwFBVV95cUxNYVRZX2VQRHJNWE52aGo5VUhVclpsb1JKb0tORkduVjZFOEV1OEJiUnBqZVJQZVJVMlVmbVo2ZjZPenJZQ2sxNHFVNWhrNmpuZjktelF3YU0zdGhfWDhRZ3c2TUtWYWdiY2NPWE1neERibENLcUVkRnc5T1NzazhQUmxmN0N5a3RTNmo0ZkJWX2RmeGhuei1xXzJjVENSUWhMaVpDNEE5VmNWT2RUTEdDd0hKRTFxV3hDYXFuQUlZN1RnYV82QVdN?oc=5",
-      "domain": "www.hawaiinewsnow.com",
-      "publisher": "Hawaii News Now",
-      "publisher_url": "https://www.hawaiinewsnow.com",
-      "language": "",
-      "seendate": "20261228T002700Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Three Ways Sahel Communities Are Building Peace Where Climate Stress Meets Fragility",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDN5ZXRXZnhOaWx6NUFYcVhhNVBHSVpOM0ZCdGpaSDViMzJIM0NvQy1uejN4WVN4aThSUk1LQ0tzYlNJNkhtOXE2OUNPbWZpemZyYmlDVlRLVEwwcnY4ZGdnWkNTNWVudUZ1bE01M0h4enhaUXpXUEE0OGxaWnRxYTFfc0xkVlFVdE1KMUlJZ0hNZldMMEhqVnI5TENTSFhlRTl1MFFrcUpUdnM?oc=5",
-      "domain": "peacenews.com",
-      "publisher": "Peace News Network",
-      "publisher_url": "https://peacenews.com",
-      "language": "",
-      "seendate": "20261228T040225Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "The Late Don McLean On Climate Change, Touring As An Old Guy, More",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JPU2JCc29hWENNcC0wN3JKazUtZGtmWTA2MXdPeWk2dVdyai1pT1ZBdUhyQjgzb2FtSlN4eE40ZFhMMU1Obm5wdTFNeEwya0xCVWZzQVg3azZEQzdxVDBHU3lUazhhTUktZTNnNjZHUHV5TGd3cS1lRElHdjIycGxJdl9nS2lQYUJzWWd3ekRPdnROMGJaalFTdVRGMkJMZElUcDlPSXZ2cmZ6anQ1ZDYwOW4?oc=5",
-      "domain": "www.forbes.com",
-      "publisher": "Forbes",
-      "publisher_url": "https://www.forbes.com",
-      "language": "",
-      "seendate": "20261227T150055Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Building coastal resilience in a changing climate | Newswise",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjVfQVZCMzExY0ttM0RIZ182MFh6YWloa3dZbWhhZ2ZTaHhoa0RYNmdfcnIwMkpBTkxhWGFqc2Uxd09GTFJaVW4xdENIQnNkSG1ZYjYtN01MTHBvUXc2eW9zQU5RNzdlSjVoRVhlZXFXZk9qZWxaNmQ4dkdJTHJCX05LUlM4VHZSMmpJ0gGLAUFVX3lxTFA2NV9BVkIzMTFjS20zREhnXzYwWHphaWhrd1ltaGFnZlNoeGhrRFg2Z19ycjAySkFOTGFYYWpzZTF3T0ZMUlpVbjF0Q0hCc2RIbVliNi03TUxMcG9RdzZ5b3NBTlE3N2VKNWhFWGVlcVdmT2plbFo2ZDh2R0lMckJfTktSUzhUdlIyakk?oc=5",
-      "domain": "www.newswise.com",
-      "publisher": "Newswise",
-      "publisher_url": "https://www.newswise.com",
-      "language": "",
-      "seendate": "20261228T020500Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Six Video Games That Let You Play Through a Changing Climate",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBQU0oxbngwdjBZa00wd3Y5Q3BVQTNIdFgyRGhoS2lsVHFEb3BFMGZJSE03NHpUcTJ1RkJveTh2akNBQkZGQXZ3WTZjUDNpVURWN1N3X0dMRE1QRHNpeEY3aWNLTE9wamZjWU1KLWxvWUdHNzdXdFlhUDVFbGlTYTRWMUVtZDJuNFpxNVdldHdGQUtTQTFZYUlHQXRmbTEwZF85X05mNGQ4elFpWjdmdw?oc=5",
-      "domain": "www.bloomberg.com",
-      "publisher": "Bloomberg.com",
-      "publisher_url": "https://www.bloomberg.com",
-      "language": "",
-      "seendate": "20261228T050000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zN0VlM3piNWdnUXdKdDlOSU9GU2RLaDl3MTBZTG9mZGhIUmVCSEFwaldYeXlJd2oyRTM1LU4xVGJUZzBMcjZNNDVhcVRVSUFvZE5KVGdZdzI4blpKd0FoSUgtdDhJbDJhZXR2aFlNRVlxN21ZdTJ0a2k5RWE?oc=5",
-      "domain": "www.npr.org",
-      "publisher": "NPR",
-      "publisher_url": "https://www.npr.org",
-      "language": "",
-      "seendate": "20261222T144321Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "What cuts to agricultural funding mean for your food",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEJGb284bFhsMC16SUxuYlQ3UWk2em1HQ096WkFhUWpxTFYxLTB3aW9lZWhRUjRMMEFlTlJ1ajVSVlE4SDlCRDAyd0lrM2p3SzJSYmszWUI5UzR0VV9GVi1Jak9fcEd6SHdHbkdPTU5ENzFXTjVqNXgzdE5UdV92SmJJWWtPQ3QxcFB2QldqZHdFcV9sbTc5dS1JVWRIb2hwYzlMamJVSEdzWjN5?oc=5",
-      "domain": "www.washingtonpost.com",
-      "publisher": "The Washington Post",
-      "publisher_url": "https://www.washingtonpost.com",
-      "language": "",
-      "seendate": "20261227T100135Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXFxdVZSQ1puUkRfYXNtSnJzem0wc2xsMWNXeFI0YVV6d1FMelFlWFVITmRwdGFwbVpRY3EzaHFTbW9xWjdsb3hGV1o3SEVOaE1YNTREVWlMbDVMNFdLd0h1Q2RfaVpMTWNXRFN1Rl90VmNVb2VRemhXQ1RTcnFnT2JTdHpkRW11Mzk5bmdMcU9XSmw4OGNWS1d4QWstdFQ1?oc=5",
-      "domain": "www.theguardian.com",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "language": "",
-      "seendate": "20261228T060000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Texas agriculture commissioner-elect warns of pest he says could be more damaging than screwworm",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPckFZaVZhODc2cF9EdTNsN3RWTHM0ZUl0SnpxZTlRVGprSG1UZHlIeGQ1LWxlaWl5aXRsYnFEUGp5OUpmVmtTWHU5ZXJVM1YyR0ZTSzJfd0xJWFM0M3lqSGN0aE45SGVlMjc3MXdVUjFvSjcxQmFYRjBQaENPTE1lQVppZkN1bHN2cWZOMGMxRjFycjNUc2thb3FjV0x4LVZRZ21ZMTJkYVZtQ0I3aWtHYl9zaGpCZ0Npc0p5bUhVZUdlYmY5Q3JGeVFKWVBIdUE3VjdYUWRMOUl3b2NFZmVyQ0NDVFk1U3hLNmRFcUJYUGtDcU13WVBhazR4ZEF1LWRfdHhNYnljZHhPR3FoZ01pQkozVUd6ZTYxUnFDTnoyQS1TSFZtMUdYZVV3U0JINFlWeUlrNk80TQ?oc=5",
-      "domain": "www.kiiitv.com",
-      "publisher": "kiiitv.com",
-      "publisher_url": "https://www.kiiitv.com",
-      "language": "",
-      "seendate": "20261228T042046Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Climate Pushing",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vOFRRemZKWUJ2S3FDRjJGTV9TeDN2MGpzcGdXQUw4TEs3ZTBVMm9qbl9vLXU4U0ljVmZQV2VnVDJLNlVUbFU4eTFEWE9rMUgzYTFDMTJ1T0NPaGFHMUZOVQ?oc=5",
-      "domain": "billmckibben.substack.com",
-      "publisher": "The Crucial Years | Bill McKibben",
-      "publisher_url": "https://billmckibben.substack.com",
-      "language": "",
-      "seendate": "20261228T022308Z",
+      "seendate": "20261228T204522Z",
       "source": "GoogleNews"
     }
   ],
